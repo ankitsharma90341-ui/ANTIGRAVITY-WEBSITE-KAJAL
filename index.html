@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AK BEAUTY | Own Your Power</title>
+    <meta name="description"
+        content="AK BEAUTY — Premium beauty for modern, ambitious women. Bold. Aggressive. Unapologetic.">
+    <meta name="keywords" content="beauty, makeup, skincare, luxury beauty, AK BEAUTY">
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================================================
+         LOADING SCREEN
+         ================================================ -->
+    <div class="loader" aria-label="Loading AK BEAUTY" role="status">
+        <h1 class="loader-text">AK BEAUTY</h1>
+    </div>
+
+    <!-- ================================================
+         CUSTOM CURSOR
+         ================================================ -->
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <div class="custom-cursor-follower" aria-hidden="true"></div>
+
+    <!-- ================================================
+         MOBILE NAVIGATION DRAWER
+         ================================================ -->
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#hero">Home</a>
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#testimonials">Testimonials</a>
+    </nav>
+
+    <!-- ================================================
+         NAVIGATION BAR
+         ================================================ -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Primary navigation">
+            <div class="logo" aria-label="AK BEAUTY Home">AK BEAUTY</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+            <button class="nav-btn" aria-label="Get Started">Get Started</button>
+            <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ================================================
+         HERO SECTION
+         ================================================ -->
+    <section id="hero" class="hero" aria-label="Hero section">
+
+        <!-- Floating ambient parallax dots (injected by JS) -->
+
+        <!-- Anti-Gravity floating elements -->
+        <div id="gravity-container" class="gravity-space">
+            <!-- Lip product image -->
+            <div class="gv-item gv-img"
+                style="top:18%;left:8%;width:70px;height:110px;background-image:url('img_lip.png');" aria-hidden="true">
+            </div>
+            <!-- Serum image -->
+            <div class="gv-item gv-img"
+                style="top:55%;left:20%;width:60px;height:90px;background-image:url('img_serum.png');"
+                aria-hidden="true"></div>
+            <!-- Text label: Lipstick -->
+            <div class="gv-item gv-text" style="top:25%;right:18%;" aria-hidden="true">Matte Lip Power</div>
+            <!-- Text label: Serum -->
+            <div class="gv-item gv-text" style="top:12%;right:38%;" aria-hidden="true">Serum X</div>
+            <!-- SPF glass panel -->
+            <div class="gv-item gv-img glass-panel" style="bottom:22%;right:12%;width:110px;height:110px;"
+                aria-hidden="true">
+                <span>SPF 50+</span>
+            </div>
+            <!-- Foundation image -->
+            <div class="gv-item gv-img"
+                style="bottom:15%;left:10%;width:70px;height:100px;background-image:url('img_foundation.png');"
+                aria-hidden="true"></div>
+            <!-- Text: "Bold." -->
+            <div class="gv-item gv-text" style="bottom:30%;right:30%;" aria-hidden="true">Bold.</div>
+        </div>
+
+        <!-- Main hero content -->
+        <div class="hero-content">
+            <h1 class="massive-text glitch-effect" data-text="AK BEAUTY">AK BEAUTY</h1>
+            <p class="tagline">Own Your Power. Beauty Without Apology.</p>
+            <button class="cta-btn fade-up">
+                <span>Shop Now</span>
+            </button>
+        </div>
+
+        <!-- Scroll down indicator -->
+        <div class="scroll-indicator" aria-hidden="true">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+
+        <!-- Hint text for gravity interaction -->
+        <p class="gravity-hint" aria-hidden="true">Click to drop</p>
+    </section>
+
+    <!-- ================================================
+         MARQUEE STRIP
+         ================================================ -->
+    <div class="marquee-section" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Own Your Power</span><span class="sep">✦</span>
+            <span>Beauty Without Apology</span><span class="sep">✦</span>
+            <span>AK BEAUTY</span><span class="sep">✦</span>
+            <span>Fierce Formula</span><span class="sep">✦</span>
+            <span>Power Collection</span><span class="sep">✦</span>
+            <span>Skin Armor</span><span class="sep">✦</span>
+            <span>Glow Serum X</span><span class="sep">✦</span>
+            <span>Own Your Power</span><span class="sep">✦</span>
+            <span>Beauty Without Apology</span><span class="sep">✦</span>
+            <span>AK BEAUTY</span><span class="sep">✦</span>
+            <span>Fierce Formula</span><span class="sep">✦</span>
+            <span>Power Collection</span><span class="sep">✦</span>
+            <span>Skin Armor</span><span class="sep">✦</span>
+            <span>Glow Serum X</span><span class="sep">✦</span>
+        </div>
+    </div>
+
+    <!-- ================================================
+         PRODUCTS SECTION
+         ================================================ -->
+    <section id="products" class="products section-margin" aria-label="Product showcase">
+        <div class="section-title fade-up-scroll">
+            <h2>The Power <span>Collection</span></h2>
+        </div>
+        <div class="product-grid">
+
+            <!-- Card 1: Matte Lip Power -->
+            <article class="product-card fade-up-scroll">
+                <span class="product-badge">New</span>
+                <div class="product-img" style="background-image:url('img_lip.png');" role="img"
+                    aria-label="Matte Lip Power"></div>
+                <div class="add-to-bag">+ Add to Bag</div>
+                <div class="product-info">
+                    <h3>Matte Lip Power</h3>
+                    <p>$34.00</p>
+                </div>
+            </article>
+
+            <!-- Card 2: Glow Serum X -->
+            <article class="product-card fade-up-scroll">
+                <span class="product-badge">Best Seller</span>
+                <div class="product-img" style="background-image:url('img_serum.png');" role="img"
+                    aria-label="Glow Serum X"></div>
+                <div class="add-to-bag">+ Add to Bag</div>
+                <div class="product-info">
+                    <h3>Glow Serum X</h3>
+                    <p>$58.00</p>
+                </div>
+            </article>
+
+            <!-- Card 3: Skin Armor SPF -->
+            <article class="product-card fade-up-scroll">
+                <div class="product-img" style="background-image:url('img_spf.png');" role="img"
+                    aria-label="Skin Armor SPF"></div>
+                <div class="add-to-bag">+ Add to Bag</div>
+                <div class="product-info">
+                    <h3>Skin Armor SPF</h3>
+                    <p>$42.00</p>
+                </div>
+            </article>
+
+            <!-- Card 4: Velvet Foundation Pro -->
+            <article class="product-card fade-up-scroll">
+                <span class="product-badge">Pro</span>
+                <div class="product-img" style="background-image:url('img_foundation.png');" role="img"
+                    aria-label="Velvet Foundation Pro"></div>
+                <div class="add-to-bag">+ Add to Bag</div>
+                <div class="product-info">
+                    <h3>Velvet Foundation Pro</h3>
+                    <p>$65.00</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ================================================
+         FEATURES STRIP
+         ================================================ -->
+    <div class="features-strip" aria-label="Brand features">
+        <div class="feature-item fade-up-scroll">
+            <div class="feature-icon" aria-hidden="true">✦</div>
+            <div class="feature-text">
+                <h4>Cruelty-Free</h4>
+                <p>No compromise on ethics</p>
+            </div>
+        </div>
+        <div class="feature-item fade-up-scroll">
+            <div class="feature-icon" aria-hidden="true">◈</div>
+            <div class="feature-text">
+                <h4>Vegan Formula</h4>
+                <p>100% plant-powered</p>
+            </div>
+        </div>
+        <div class="feature-item fade-up-scroll">
+            <div class="feature-icon" aria-hidden="true">◉</div>
+            <div class="feature-text">
+                <h4>Dermatologist Tested</h4>
+                <p>Safe for all skin types</p>
+            </div>
+        </div>
+        <div class="feature-item fade-up-scroll">
+            <div class="feature-icon" aria-hidden="true">❋</div>
+            <div class="feature-text">
+                <h4>Free Shipping</h4>
+                <p>Orders over $50</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================
+         ABOUT SECTION
+         ================================================ -->
+    <section id="about" class="about" aria-label="About AK BEAUTY">
+        <div class="about-content fade-up-scroll">
+            <h2 class="bold-headline">
+                Unap&shy;ologetic.<br>
+                <span class="accent">Fierce.</span><br>
+                Yours.
+            </h2>
+            <p class="about-text">
+                AK BEAUTY is not just makeup. It is armor. Crafted for the modern, ambitious woman who turns heads and
+                breaks boundaries. Clean ingredients, high-impact performance — because you deserve nothing less.
+            </p>
+            <a href="#products" class="about-cta">Explore the Collection</a>
+        </div>
+    </section>
+
+    <!-- ================================================
+         WHY AK BEAUTY SECTION
+         ================================================ -->
+    <section id="why-us" class="why-us section-margin" aria-label="Why AK BEAUTY">
+        <div class="split-layout">
+
+            <!-- Text side -->
+            <div class="split-text fade-up-scroll">
+                <h2>Why Choose<br>AK BEAUTY</h2>
+                <p>We redefine beauty standards to be fierce and high-performing. Experience the gravity of pure
+                    elegance, backed by science and bold design.</p>
+                <div class="counters">
+                    <div class="counter-box">
+                        <div>
+                            <span class="counter" data-target="10000">0</span>
+                            <span class="counter-suffix">+</span>
+                        </div>
+                        <p>Customers</p>
+                    </div>
+                    <div class="counter-box">
+                        <div>
+                            <span class="counter" data-target="98">0</span>
+                            <span class="counter-suffix">%</span>
+                        </div>
+                        <p>Satisfaction</p>
+                    </div>
+                    <div class="counter-box">
+                        <div>
+                            <span class="counter" data-target="25">0</span>
+                            <span class="counter-suffix">+</span>
+                        </div>
+                        <p>Products</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual side -->
+            <div class="split-visual fade-left-scroll">
+                <div class="abstract-shape shape-1" aria-hidden="true"></div>
+                <div class="abstract-shape shape-2" aria-hidden="true"></div>
+                <img src="img_serum.png" alt="AK BEAUTY Glow Serum lifestyle shot" class="visual-img" loading="lazy">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================================================
+         TESTIMONIALS SECTION
+         ================================================ -->
+    <section id="testimonials" class="testimonials" aria-label="Customer testimonials">
+        <h2 class="fade-up-scroll">Voices of Power</h2>
+        <div class="carousel-container fade-up-scroll" role="region" aria-label="Testimonials carousel">
+
+            <!-- Arrow buttons -->
+            <button class="carousel-arrow prev" aria-label="Previous testimonial">&#8592;</button>
+            <button class="carousel-arrow next" aria-label="Next testimonial">&#8594;</button>
+
+            <div class="carousel-track">
+                <div class="testimonial-slide" role="group" aria-label="Testimonial 1 of 3">
+                    <p class="quote">&ldquo;The Matte Lip Power stays flawlessly all day. It&rsquo;s like armor for my
+                        confidence in the boardroom.&rdquo;</p>
+                    <p class="author">— Elena R.</p>
+                </div>
+                <div class="testimonial-slide" role="group" aria-label="Testimonial 2 of 3">
+                    <p class="quote">&ldquo;Minimalist packaging, maximum impact. The Serum X transformed my skin in
+                        just two weeks.&rdquo;</p>
+                    <p class="author">— Sophia K.</p>
+                </div>
+                <div class="testimonial-slide" role="group" aria-label="Testimonial 3 of 3">
+                    <p class="quote">&ldquo;Unapologetically bold. This is what modern beauty feels like. AK BEAUTY is
+                        my weapon.&rdquo;</p>
+                    <p class="author">— Jasmine T.</p>
+                </div>
+            </div>
+
+            <!-- Dot navigation -->
+            <div class="carousel-nav" role="tablist" aria-label="Carousel navigation">
+                <button class="nav-dot active" data-index="0" aria-label="Slide 1" role="tab"></button>
+                <button class="nav-dot" data-index="1" aria-label="Slide 2" role="tab"></button>
+                <button class="nav-dot" data-index="2" aria-label="Slide 3" role="tab"></button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================================================
+         FOOTER
+         ================================================ -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>AK BEAUTY</h2>
+                <p>Bold. Aggressive.<br>Unapologetic.</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="#hero">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#about">About</a>
+                <a href="#why-us">Why Us</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="footer-social" aria-label="Social media">
+                <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+                <a href="#" class="social-icon" aria-label="TikTok">TT</a>
+                <a href="#" class="social-icon" aria-label="X (Twitter)">X</a>
+                <a href="#" class="social-icon" aria-label="Pinterest">PT</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AK BEAUTY. All rights reserved. Bold by design.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
